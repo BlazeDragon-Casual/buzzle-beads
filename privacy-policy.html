@@ -70,7 +70,7 @@
   </p>
 
   <p>
-    The App integrates third-party software development kits (SDKs), including Google Mobile Ads, mediated advertising SDKs, AppsFlyer, and, in supported Android versions, Google Analytics for Firebase. These services may collect information automatically and transmit it directly to their providers for advertising, attribution, analytics, diagnostics, and fraud prevention. Device identifiers and IP addresses can be personal information even when no account is created.
+    The App integrates third-party software development kits (SDKs), including Google Mobile Ads, mediated advertising SDKs, AppsFlyer, and Google Analytics for Firebase in Android and iOS versions that include and enable gameplay analytics under the controls described below. These services may collect information automatically and transmit it directly to their providers for advertising, attribution, analytics, diagnostics, and fraud prevention. Device identifiers and IP addresses can be personal information even when no account is created. Features and collection differ by release; this description does not mean that older versions without gameplay analytics collect these events.
   </p>
 
   <p>
@@ -216,15 +216,23 @@
   <h3 id="google-analytics">Google Analytics for Firebase and Google signals</h3>
 
   <p>
-    In Android versions with gameplay analytics enabled, we use Google Analytics for Firebase to understand where players finish or leave levels and how often they use tools or rewarded ads. Google may receive an app-instance identifier, device and app information, gameplay events, and ad impression and revenue events. Where the App requests your consent for analytics storage, it waits for your choice before starting gameplay measurement. Elsewhere, basic gameplay measurement may be enabled by default.
+    In Android and iOS versions with gameplay analytics enabled, we use Google Analytics for Firebase to understand where players finish or leave levels and how often they use tools or rewarded ads. Google may receive an app-instance identifier, device and app information, basic gameplay events, and ad impression and revenue events. Collection depends on the features included in that release, the applicable age protections, and the privacy controls described here; a policy update does not itself enable analytics in an older installed version.
   </p>
 
   <p>
-    Where we enable Google signals and have the necessary consent, Google may associate information about your use of Buzzle Beads with your signed-in Google Account if you have turned on Ads Personalization. Google uses this association to provide us with aggregate audience reports, including demographics and interests. We do not receive your Google Account name or email address in those reports.
+    Gameplay analytics starts disabled while the App determines the applicable consent requirements. Where a consent management platform (CMP) form applies, including in the European Economic Area, the United Kingdom and Switzerland, measurement requires a valid choice permitting analytics storage. Declining or withdrawing that permission stops further gameplay analytics collection, and you can keep playing. Restarting, upgrading, or moving to another region must not replace a saved refusal with a default permission. If the consent result is unresolved or cannot be checked, that is not permission to start measurement.
   </p>
 
   <p>
-    In the European Economic Area, the United Kingdom and Switzerland, supported Android versions use Google's consent form. You can review the purposes listed there and change your choices later in the game's Settings under “Ad privacy choices” when that option is available. You can keep playing if you decline. You can also manage Ads Personalization in <a href="https://myadcenter.google.com/">My Ad Center</a> and review or delete activity saved to your Google Account in <a href="https://myactivity.google.com/">My Activity</a>. For help with a privacy or deletion request, use the contact in section 19.
+    Where a fresh, valid consent check determines that no form is required, basic gameplay measurement may be enabled by default, subject to applicable law, age protections, and existing privacy choices. This default does not override a saved CMP refusal or withdrawal. Permission to request or display ads is not permission for analytics storage. Advertising, basic gameplay analytics, AppsFlyer attribution, and optional crash diagnostics have separate purposes and controls; enabling one does not automatically enable the others.
+  </p>
+
+  <p>
+    Where Google signals is supported and enabled, Google may associate information about your use of Buzzle Beads with your signed-in Google Account only when the applicable consent and platform requirements are met and you have turned on Ads Personalization. Analytics permission alone, or enabling Google signals in our account, does not grant permission for advertising-related storage, use of data for ads, personalization, or tracking. On iOS, tracking subject to Apple's App Tracking Transparency (ATT) also requires ATT authorization. Where available, Google uses the permitted association to provide aggregate audience reports, including demographics and interests; we do not receive your Google Account name or email address in those reports.
+  </p>
+
+  <p>
+    Android and iOS versions with this feature use Google's consent form where it applies. You can review the purposes listed there and change or withdraw your choices later in the game's Settings under “Ad privacy choices” when that option is available. You can keep playing if you decline. You can also manage Ads Personalization in <a href="https://myadcenter.google.com/">My Ad Center</a> and review or delete activity saved to your Google Account in <a href="https://myactivity.google.com/">My Activity</a>. For help with a privacy or deletion request, use the contact in section 19.
   </p>
 
   <h3>AppsFlyer Attribution and Analytics</h3>
@@ -269,6 +277,10 @@
 
   <p>
     If you allow tracking, third-party advertising partners may use your device’s advertising identifier to provide and measure personalized ads. If you do not allow tracking, the App may still show ads, but they may be less personalized.
+  </p>
+
+  <p>
+    Where ATT applies, a choice in a CMP form does not override an ATT refusal, and ATT authorization does not replace the separate consent required for analytics or advertising purposes. Basic gameplay analytics that does not involve tracking across other companies' apps or websites is assessed separately under the analytics controls above; it does not itself authorize access to IDFA or cross-company tracking.
   </p>
 
   <h2>7. Consent for Users in Certain Regions</h2>
